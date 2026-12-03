@@ -12,7 +12,9 @@ vim.keymap.set('n', 'N', 'Nzzzv')
 
 --NvimTree
 --vim.keymap.set('n', '<leader>pv', vim.cmd.Ex, { desc = 'Navigate to Netrw explorer' })
-vim.keymap.set('n', '<leader>pv', ':NvimTreeToggle<cr>', { desc = 'Toggle NvimTree' })
+-- vim.keymap.set('n', '<leader>pv', ':NvimTreeToggle<cr>', { desc = 'Toggle NvimTree' })
+vim.keymap.set('n', '<leader>ee', ':NvimTreeToggle<cr>', { desc = 'Toggle NvimTree' })
+vim.keymap.set('n', '<leader>ef', ':NvimTreeFindFile<cr>', { desc = 'Toggle NvimTree' })
 
 --Telescope
 vim.keymap.set('n', '<leader>sc', ':Telescope git_status<cr>', { desc = 'Search changed files (git)' })
